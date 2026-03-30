@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #E8762A;
+  --color-primary-dark: #C85E18;
+  --color-primary-light: #F5A55A;
+  --color-dark: #1A1A2E;
+  --color-dark-2: #16213E;
+  --color-dark-card: #222236;
+  --color-text: #1A1A1A;
+  --color-text-gray: #666666;
+  --color-text-light: #999999;
+  --color-border: #E5E5E5;
+  --color-bg-light: #F7F7F7;
+  --color-bg-orange-light: #FFF5EC;
+
+  --font-sans: 'Poppins', 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1A1A1A;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Swiper custom styles */
+.swiper-pagination-bullet-active {
+  background: #E8762A !important;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #E8762A !important;
+}
